@@ -16,6 +16,10 @@ Protected FisherGate can become ill-conditioned if normal reasoning nearly spans
 
 The native benchmark ran on the official Qwen3-0.6B BF16 checkpoint, verified by SHA-256. The one-row edit had the largest retained RSS delta. Each edit currently records a full readout undo buffer, and the first mutation also records a base copy. The measurements in records/bench_cow.json are from a single execution.
 
-Four native verification cases passed with AddressSanitizer and UndefinedBehaviorSanitizer. Eight Python tests passed, covering the native NumPy view, exact numeric scoring, split integrity, FPE accounting, FisherGate, and the script sandbox. Three tests that require MLX were skipped because the Metal runtime was unavailable.
+Four native verification cases passed with AddressSanitizer and UndefinedBehaviorSanitizer. Nine Python tests passed in the Codex session. Three Metal tests and one native HumanEval sandbox test were skipped in that session. Both smoke tests passed from macOS Terminal on 5 December 2026.
 
-The local execution environment rejected the HumanEval sandbox profile. Real model ablations, frontier hypothesis trajectories, and held-out accuracy and retention remain unmeasured.
+On macOS 26, the HumanEval worker imports Apple's loader rules, allows metadata checks along the Python and scratch paths, and launches the framework interpreter directly. The profile starts from default deny and permits execution of the selected interpreter by exact path.
+
+The completed baseline recorded 64 correct GSM8K answers out of 100 and zero HumanEval passes out of 64. The generation cap was reached on 71 GSM8K and 63 HumanEval rollouts. The raw record identifies commit 4f449ac, which was HEAD when the run started. The HumanEval startup fixes were working-tree edits at the time and are included with the published record. [Baseline record](../records/v0_baseline.json) · [Split manifest](../records/splits/manifest.json)
+
+Model ablations, frontier hypothesis trajectories, and holdout results remain unmeasured.

@@ -26,7 +26,7 @@ class Rollout:
     loop: bool
 
 
-def code_answer(text, problem, timeout=3):
+def code_answer(text, problem, timeout=3, *, diagnostic=False):
     if sys.platform != "darwin" or not shutil.which("sandbox-exec"):
         raise RuntimeError("HumanEval execution requires macOS sandbox-exec")
     import ast
@@ -70,22 +70,45 @@ def code_answer(text, problem, timeout=3):
             "del resource\n"
         )
         path.write_text(limits + completion + "\n" + problem.test + f"\ncheck({problem.entry_point})\n")
-        interpreter = str(Path(sys.executable).resolve())
-        roots = {str(Path(sys.base_prefix).resolve()), str(directory), interpreter}
-        allow = " ".join(f"(subpath {json.dumps(root)})" for root in sorted(roots))
-        profile = (f"(version 1) (deny default) (allow process-exec (literal {json.dumps(interpreter)})) "
-                   "(allow sysctl-read) (allow file-read* (literal \"/dev/null\")) "
-                   f"(allow file-read* {allow} (subpath \"/usr/lib\") (subpath \"/System/Library\"))")
+        python_prefix = Path(sys.base_prefix).resolve()
+        interpreter_path = Path(sys.executable).resolve()
+        # Framework Python may ship a launcher that spawns the actual interpreter.
+        framework_python = (python_prefix / "Resources/Python.app/Contents/MacOS/Python").resolve()
+        if framework_python.is_relative_to(python_prefix) and framework_python.is_file():
+            interpreter_path = framework_python
+        interpreter = str(interpreter_path)
+        executable = f"(literal {json.dumps(interpreter)})"
+        python_root = json.dumps(str(python_prefix))
+        runtime_paths = f'{executable} (subpath {python_root}) (subpath "/usr/lib") (subpath "/System/Library")'
+        scratch_path = f"(subpath {json.dumps(str(directory))})"
+        # realpath needs metadata for every path component, including symlink aliases.
+        metadata_paths = (interpreter, sys.base_prefix, str(python_prefix), temp, str(directory))
+        ancestors = " ".join(f"(path-ancestors {json.dumps(name)})" for name in dict.fromkeys(metadata_paths))
+        # On recent macOS releases dyld starts from the sealed OS Cryptex.
+        dyld_profile = Path("/System/Library/Sandbox/Profiles/dyld-support.sb")
+        dyld_rules = f"(import {json.dumps(str(dyld_profile))}) " if dyld_profile.is_file() else ""
+        profile = (
+            f"(version 1) (deny default) {dyld_rules}(allow process-exec {executable}) (allow sysctl-read) "
+            f'(allow file-read* file-test-existence {runtime_paths} (literal "/dev/null") {scratch_path}) '
+            f"(allow file-read-metadata file-test-existence {ancestors}) "
+            f"(allow file-map-executable {runtime_paths})"
+        )
         try:
             result = subprocess.run(
-                ["/usr/bin/sandbox-exec", "-p", profile, interpreter, "-I", "-S", str(path)],
-                cwd=directory, env={"LANG": "C", "PYTHONDONTWRITEBYTECODE": "1"},
+                ["/usr/bin/sandbox-exec", "-p", profile, interpreter, "-I", "-S", "-B", str(path)],
+                cwd=directory, env={"LANG": "C"},
                 stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=timeout,
             )
-        except subprocess.TimeoutExpired:
+        except subprocess.TimeoutExpired as error:
+            if diagnostic:
+                raise RuntimeError(f"HumanEval sandbox timed out after {timeout} seconds") from error
             return False
         if result.stderr.startswith(b"sandbox-exec:"):
             raise RuntimeError(result.stderr.decode(errors="replace").strip())
+        if diagnostic and result.returncode:
+            detail = result.stderr.decode(errors="replace").strip()[:4000]
+            message = f"HumanEval subprocess exited with status {result.returncode}"
+            raise RuntimeError(f"{message}\n{detail}" if detail else message)
         return result.returncode == 0
 
 

@@ -1,0 +1,1607 @@
+{
+  "accepted": false,
+  "baseline": {
+    "ret": [
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/61",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/104",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/105",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/42",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/145",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/130",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/88",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/11",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/137",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/66",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/30",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/124",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/154",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/18",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/127",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/121",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/0",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/17",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/52",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/123",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/38",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/72",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/132",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/95",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/2",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/19",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/76",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/109",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/67",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/159",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/158",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/144",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/112",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/3",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/102",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/54",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/32",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/75",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/14",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/128",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/53",
+        "seed": 42,
+        "tokens": 496,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/43",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/63",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/99",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/49",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/65",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/118",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/115",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/64",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/16",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/83",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/69",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/131",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/25",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/78",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/110",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/13",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/91",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/134",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/140",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/36",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/60",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/92",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "HumanEval/27",
+        "seed": 42,
+        "tokens": 512,
+        "truncated": true
+      }
+    ],
+    "val": [
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1074",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3325",
+        "seed": 42,
+        "tokens": 626,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/2122",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/113",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/2556",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6903",
+        "seed": 42,
+        "tokens": 548,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1186",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6105",
+        "seed": 42,
+        "tokens": 637,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/4198",
+        "seed": 42,
+        "tokens": 705,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1228",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/85",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1925",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/7260",
+        "seed": 42,
+        "tokens": 668,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5125",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3667",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/2373",
+        "seed": 42,
+        "tokens": 654,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3150",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/7038",
+        "seed": 42,
+        "tokens": 508,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/682",
+        "seed": 42,
+        "tokens": 675,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/731",
+        "seed": 42,
+        "tokens": 747,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5721",
+        "seed": 42,
+        "tokens": 717,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4836",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6922",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/878",
+        "seed": 42,
+        "tokens": 674,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3545",
+        "seed": 42,
+        "tokens": 757,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5260",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/4770",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/41",
+        "seed": 42,
+        "tokens": 431,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3450",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1602",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4631",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/2780",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/6186",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/234",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6921",
+        "seed": 42,
+        "tokens": 621,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1119",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/99",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3269",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5513",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5961",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/2603",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3926",
+        "seed": 42,
+        "tokens": 736,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/3042",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/2756",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1753",
+        "seed": 42,
+        "tokens": 511,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/981",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/5866",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3308",
+        "seed": 42,
+        "tokens": 574,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5490",
+        "seed": 42,
+        "tokens": 748,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/7241",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1406",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5872",
+        "seed": 42,
+        "tokens": 562,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/7219",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1832",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4411",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4105",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/2600",
+        "seed": 42,
+        "tokens": 529,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6950",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3737",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6314",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6183",
+        "seed": 42,
+        "tokens": 584,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/2725",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/314",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1518",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/2134",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/458",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5407",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5868",
+        "seed": 42,
+        "tokens": 613,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/7190",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/6626",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6622",
+        "seed": 42,
+        "tokens": 721,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/805",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1276",
+        "seed": 42,
+        "tokens": 740,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/3696",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4327",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3624",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/6977",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/224",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1952",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/4255",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4971",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6096",
+        "seed": 42,
+        "tokens": 693,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/4422",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/3514",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1068",
+        "seed": 42,
+        "tokens": 508,
+        "truncated": false
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/7215",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/7170",
+        "seed": 42,
+        "tokens": 576,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/1552",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/7211",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/5518",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/6779",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5119",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/6807",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/4568",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/5126",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/143",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": false,
+        "correct": false,
+        "loop": false,
+        "problem_id": "gsm8k/train/1364",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/3979",
+        "seed": 42,
+        "tokens": 630,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/7338",
+        "seed": 42,
+        "tokens": 679,
+        "truncated": false
+      },
+      {
+        "closed": true,
+        "correct": true,
+        "loop": false,
+        "problem_id": "gsm8k/train/271",
+        "seed": 42,
+        "tokens": 768,
+        "truncated": true
+      }
+    ],
+    "val_accuracy": 0.64
+  },
+  "budget": {
+    "fpe_spent": 164,
+    "max_fpe": 256
+  },
+  "candidate_patch": null,
+  "config": {
+    "baseline": "records/v0_baseline.json",
+    "diagnostic_rollouts": 16,
+    "frontier": {
+      "final_layers": 0,
+      "max_code_calls": 8,
+      "timeout": 30
+    },
+    "gain_multiplier": 1.05,
+    "lora": {
+      "alpha": 16,
+      "batch_size": 1,
+      "final_layers": 0,
+      "lr": 0.001,
+      "rank": 8
+    },
+    "max_fpe": 256,
+    "max_tokens": 768,
+    "model": "Qwen/Qwen3-0.6B",
+    "post_beta": 0.72,
+    "protected_rank": 32,
+    "protected_variance": 0.95,
+    "retention_epsilon": 0.02,
+    "retention_max_tokens": 512,
+    "seeds": [
+      42
+    ],
+    "splits": "records/splits",
+    "temperature": 0.0,
+    "top_p": 0.95
+  },
+  "git_commit": "4f449aca0e756e99449abbee9b28f8c7ccd58a8e",
+  "hardware": {
+    "chip": "Apple M5",
+    "mlx_version": "0.32.5",
+    "os": "macOS-26.7.3-arm64-arm-64bit",
+    "ram_gb": 16
+  },
+  "identity": {
+    "max_tokens": 768,
+    "model_sha256": "1808740228a6625d5fd1d5180b80c7d612982122c03bc16f9d303bd0b1b43251",
+    "retention_epsilon": 0.02,
+    "retention_max_tokens": 512,
+    "seeds": [
+      42
+    ],
+    "split_sha256": "473f56d240e7275f8abe40586afd6e8e8d520677fff01777ac79881183c20577",
+    "temperature": 0.0,
+    "top_p": 0.95
+  },
+  "method": "baseline",
+  "metrics": {
+    "retention": {
+      "acc_base": 0.0,
+      "acc_cand": 0.0,
+      "delta": 0.0,
+      "passed_constraint": true
+    },
+    "val": {
+      "acc_base": 0.64,
+      "acc_cand": 0.64,
+      "avg_tokens_base": 729.0,
+      "avg_tokens_cand": 729.0,
+      "closure_rate_base": 0.54,
+      "closure_rate_cand": 0.54,
+      "delta": 0.0,
+      "loop_rate_base": 0.0,
+      "loop_rate_cand": 0.0,
+      "p_signflip": 1.0,
+      "r_to_r": 64,
+      "r_to_w": 0,
+      "se": 0.0,
+      "truncation_rate_base": 0.71,
+      "truncation_rate_cand": 0.71,
+      "w_to_r": 0,
+      "w_to_w": 36,
+      "z": 0.0
+    }
+  },
+  "model": {
+    "dtype": "BF16",
+    "lm_head_untied": true,
+    "name": "Qwen/Qwen3-0.6B"
+  },
+  "patch": {
+    "l2_delta": 0.0,
+    "linf_delta": 0.0,
+    "max_rel_change": 0.0,
+    "num_changed_elements": 0,
+    "orthogonality_err_linf": null,
+    "params_modified_pct": 0.0,
+    "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tensors_touched": [],
+    "total_elements": 751632384
+  },
+  "resources": {
+    "peak_mlx_mb": 1866.909932,
+    "peak_python_mb": 196.119197,
+    "peak_rss_mb": 1717.53472,
+    "wall_clock_s": {
+      "api": 0.0,
+      "cow_patch_sync_s": 0.0,
+      "cow_sync": 0.0,
+      "forward": 2582.4002065437962,
+      "frontier_api_s": 0.0,
+      "linalg": 0.0,
+      "linalg_solve_s": 0.0,
+      "lora_backward_s": 0.0,
+      "sandbox_exec_s": 0.0,
+      "student_forward_s": 2582.4002065437962,
+      "total": 2616.5015616659657
+    }
+  },
+  "run_id": "94b1399b287e4fcab7808a423500abc8",
+  "schema_version": "1.0",
+  "shared_baseline": null
+}

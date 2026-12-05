@@ -33,13 +33,28 @@ uvx --from cmake ctest --test-dir build/native --output-on-failure
 
 One forward rollout costs 1 FPE per example. Each LoRA training example costs 3 FPE. Candidate selection uses paired seeds, a sign-flip permutation test and a HumanEval retention constraint. Each optimizer has its own budget and shares the same baseline. Records include wall-clock stages and memory peaks.
 
+## Qwen3-0.6B baseline
+
+Both the Qwen3 generation smoke test and the sandboxed HumanEval smoke test passed in macOS Terminal. The baseline used seed 42 and greedy decoding on a 16 GB Apple M5. All 164 rollouts matched the published split manifest. The run took 43 min 37 s and spent 164 FPE.
+
+| Split | Correct | Token cap | Reached cap |
+| --- | ---: | ---: | ---: |
+| GSM8K validation | 64/100 | 768 | 71/100 |
+| HumanEval retention | 0/64 | 512 | 63/64 |
+
+The HumanEval score sits at the floor of the retention metric for these decode settings. Ablations and holdout evaluation are pending. [Baseline record](records/v0_baseline.json) · [Split manifest](records/splits/manifest.json)
+
 ## Reproduce an experiment
 
-Run these commands from the repository root. The default config selects Qwen3-0.6B with a 256-FPE optimizer budget. The first command records the four split manifests. To pin dataset revisions, pass the two revision flags shown by weighttx prepare-splits --help.
+Run these commands from the repository root. The default config selects Qwen3-0.6B with a 256-FPE optimizer budget and uses the checked-in manifest and baseline. To repeat the smoke tests and baseline on macOS, write the new record to a separate file.
 
 ~~~bash
-weighttx prepare-splits --seed 42 --out records/splits/
-weighttx eval-baseline --config configs/qwen3_0.6b_gsm8k.yaml --out records/v0_baseline.json
+bash scripts/run_baseline.sh records/v0_baseline_repeat.json
+~~~
+
+The commands below use the published baseline in records/v0_baseline.json.
+
+~~~bash
 weighttx run-fwsp --out records/v1_fwsp.json
 weighttx run-lora --max-fpe 256 --out records/v3_lora.json
 weighttx run-llm-wsp --provider openai --model "$WEIGHTTX_FRONTIER_MODEL" \
