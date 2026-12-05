@@ -2,13 +2,22 @@ import importlib
 import json
 import struct
 import unittest
+from functools import cache
+
+
+@cache
+def _import_optional(name):
+    try:
+        return importlib.import_module(name), None
+    except (ImportError, RuntimeError) as error:
+        return None, str(error)
 
 
 def optional(name):
-    try:
-        return importlib.import_module(name)
-    except (ImportError, RuntimeError) as error:
-        raise unittest.SkipTest(f"{name} unavailable: {error}") from error
+    module, error = _import_optional(name)
+    if module is None:
+        raise unittest.SkipTest(f"{name} unavailable: {error}")
+    return module
 
 
 def make_checkpoint(path, entries):
