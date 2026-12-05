@@ -14,4 +14,8 @@ Protected FisherGate can become ill-conditioned if normal reasoning nearly spans
 
 ## Empirical status
 
-Real model ablations, frontier hypothesis trajectories, and confirmatory accuracy and retention are pending. No experimental improvement or failed frontier hypothesis has been measured.
+The native benchmark ran on the official Qwen3-0.6B BF16 checkpoint, verified by SHA-256. The one-row edit had the largest retained RSS delta. Each edit currently records a full readout undo buffer, and the first mutation also records a base copy. The measurements in records/bench_cow.json are from a single execution.
+
+Four native verification cases passed with AddressSanitizer and UndefinedBehaviorSanitizer. Eight Python tests passed, covering the native NumPy view, exact numeric scoring, split integrity, FPE accounting, FisherGate, and the script sandbox. Three tests that require MLX were skipped because the Metal runtime was unavailable.
+
+The local execution environment rejected the HumanEval sandbox profile. Real model ablations, frontier hypothesis trajectories, and held-out accuracy and retention remain unmeasured.

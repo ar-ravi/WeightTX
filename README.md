@@ -63,11 +63,15 @@ weighttx bench-cow --model Qwen/Qwen3-0.6B \
   --binary build/bench/bench_cow --out records/bench_cow.json
 ~~~
 
-| Workload | Measurement |
-| --- | --- |
-| Full reload | Copy all mapped checkpoint tensors into fresh heap buffers |
-| Initial mmap | Map shards and validate headers |
-| Row edit and rollback | Apply one BF16 readout update and restore the original bytes |
-| Candidate switch | Alternate between two committed readout snapshots |
+### Qwen3-0.6B benchmark on Apple Silicon
 
-The benchmark records microseconds, minor page faults per iteration, and RSS delta. Model-scale benchmark and ablation results are pending. [Implementation notes](docs/worklog.md) describe verification and known limitations.
+| Workload | Wall time (ms) | Minor faults per iteration | RSS delta (MB) |
+| --- | ---: | ---: | ---: |
+| Full reload | 6210.69 | 92106 | 23.77 |
+| Initial mmap | 2.31 | 3 | 0.00 |
+| Row edit and rollback | 1074.88 | 57002 | 913.33 |
+| Candidate switch | 223.80 | 36344 | 254.80 |
+
+One run on the 1.50 GB BF16 checkpoint. RSS is sampled before and after each benchmark, so it does not describe peak memory. The initial mapping avoids touching tensor data. A row edit still backs up the full readout tensor. [Raw benchmark record](records/bench_cow.json)
+
+GSM8K and HumanEval ablation results are pending. [Implementation notes](docs/worklog.md) describe verification and known limitations.
