@@ -9,3 +9,6 @@ __pycache__/
 *.safetensors
 *.wal.jsonl
 records/.state/
+*.so
+*.dylib
+records/splits/.holdout/

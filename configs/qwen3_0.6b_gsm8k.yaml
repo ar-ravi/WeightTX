@@ -1,0 +1,25 @@
+model: Qwen/Qwen3-0.6B
+splits: records/splits
+baseline: records/v0_baseline.json
+seeds: [42]
+temperature: 0.0
+top_p: 0.95
+max_tokens: 768
+retention_max_tokens: 512
+max_fpe: 256
+diagnostic_rollouts: 16
+protected_variance: 0.95
+protected_rank: 32
+post_beta: 0.72
+gain_multiplier: 1.05
+retention_epsilon: 0.02
+frontier:
+  max_code_calls: 8
+  final_layers: 0
+  timeout: 30
+lora:
+  rank: 8
+  alpha: 16
+  final_layers: 0
+  lr: 0.001
+  batch_size: 1
