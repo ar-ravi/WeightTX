@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+build/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+.env
+*.safetensors
+*.wal.jsonl
+records/.state/
